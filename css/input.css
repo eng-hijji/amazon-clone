@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+--color-bg-dark: #0f1115;
+  --color-accent-yellow: #f2b807;
+  --color-text-primary: #ffffff;
+  --color-text-muted: #9ca3af;
+  --color-bg-light: #ffffff;
+  
+
+  --color-card-gray: #e5e7eb;
+  --color-card-offwhite: #f3f4f6;
+  --color-card-taupe: #8c7a6b;
+  --color-card-tan: #d2b48c;
+}
