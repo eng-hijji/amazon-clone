@@ -11,12 +11,12 @@ let quantityCounter=document.querySelector('.cartCounter');
            Object.keys(productsList).forEach(id=>{
             let item=productsList[id];
               sum+=`
-              <div class="card grid gap-2 " data-id='${id}'>
-            <div class=" rounded-xl p-6 bg-accent-yellow"><img src="${item.path}" alt="" class="object-cover w-full aspect-square"></div>
+              <div class="card grid gap-2 p-4  hover:shadow-2xl hover:border-0.5 rounded-xl transition-shadow duration-300 ease" data-id='${id}'>
+            <div class="overflow-hidden rounded-xl p-6 bg-accent-yellow group "><img src="${item.path}" alt="" class="object-cover w-full aspect-square group-hover:scale-115 transition-transform duration-600 ease "></div>
             <div class="text-xl px-2">${item.name}</div>
             <div class="text-lg px-2" >${FullPrice(item.priceInCents)}$</div>
              <div class="text-lg px-2 flex items-center gap-1" >
-             <div class="bg-gray-500 px-0.5 flex items-center justify-center text-white hover:bg-gray-300 cursor-pointer plus">+</div>
+             <div class="bg-gray-300 px-0.5 flex items-center justify-center text-white hover:bg-gray-300 cursor-pointer plus">+</div>
              <input class="border-2 text-[#111b1d] border-gray-400 max-w-7 text-center quantity" value='1' name='quantity'>
                 <div class="bg-gray-500 px-1 flex items-center justify-center text-white hover:bg-gray-300 cursor-pointer minus">-</div>
              </div>
