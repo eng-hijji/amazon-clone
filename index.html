@@ -9,41 +9,43 @@
 </head>
 <body class="font-sans font-medium min-h-screen">
   <header id="header" >
-    <div class="bg-accent-yellow  fixed w-full top-0 z-30">
-      <nav class="max-w-7xl mx-auto text-[#1D2311] flex items-center justify-between gap-4 px-4 py-3 ">
-        <h1 class="text-2xl font-bold">HIJJI'S</h1>
+    <div class="bg-accent-yellow  fixed w-full top-0 z-50">
+      <nav class="sm:max-w-7xl w-full mx-auto text-[#1D2311] flex items-center justify-between gap-4 px-4 py-3 ">
+    <div class="relative z-20 flex items-center justify-between gap-4 px-4 py-3 sm:py-0 sm:px-0 w-full sm:w-auto bg-accent-yellow w-full ">    <h1 class="text-2xl font-bold ">HIJJI'S</h1>
         <div class="sm:hidden">
           <i class="fa-solid fa-bars  text-2xl cursor-pointer  menu "></i>
 
-        </div>
+        </div></div>
      
-        <ul class="sm:flex items-center gap-4 text-lg  hidden">
+       <div class=" sm:flex flex-col sm:flex-row items-center justify-start pt-28 px-6   gap-10 sm:gap-6 sm:justify-between sm:px-0 sm:pt-0 fixed inset-0 sm:inset-auto sm:static   hidden text-white z-10 mainmenu bg-bg-dark sm:bg-transparent ">
+ <ul class="flex items-center justify-center gap-6 text-lg flex-col sm:flex-row ">
 
 
 
 
-          <li ><a href="#header" class="relative pb-1 text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">Home</a></li>
+          <li ><a href="#header" class="relative pb-1  sm:text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">Home</a></li>
 
 
 
-  <li ><a href="#about" class="relative pb-1 text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">about</a></li>
-          <li><a href="#products"   class="relative pb-1 text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">Products</a></li>
-          <li><a href="#contact-us"   class="relative pb-1 text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">contact us</a></li>
+  <li ><a href="#about" class="relative pb-1 sm:text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">about</a></li>
+          <li><a href="#products"   class="relative pb-1 sm:text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">Products</a></li>
+          <li><a href="#contact-us"   class="relative pb-1 sm:text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">contact us</a></li>
         </ul>
 
-        <div class=" sm:flex items-center gap-3 hidden ">
-          <div class="flex gap-0.5 items-center text-lg relative pb-1 text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">log in
+        <div class=" flex items-center gap-3  ">
+          <div class="flex gap-0.5 items-center text-lg relative pb-1 sm:text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">log in
             <i class="fa fa-sign-in" aria-hidden="true"></i>
           </div>
           <div class="relative flex items-center w-fit"><a href="checkout.html"><i class="fa-solid fa-cart-shopping  text-lg"></i>
           <div class="absolute p-0.5 text-[14px] rounded-full w-5 h-5 flex items-center justify-center bg-red-500 text-white -top-3.5 -left-2 cartCounter">0</div></a>
           </div>
         </div>
+       </div>
 
       </nav>  </div>
 
 
-
+<!-- 
          <div class="fixed top-0 bottom-0 w-full  transition duration-300 ease bg-bg-dark text white z-10 text-white sm:hidden  py-20 px-6 text-xl font-light -translate-x-full mobileMenu">
           <ul class="max-w-7xl mx-auto grid gap-6  text-center">
             <li>Home</li>
@@ -70,9 +72,9 @@
 
 
           </div>
-        </div>
-        <div></div>
-          </div>
+        </div> -->
+      
+          
 
         </div>
 
@@ -137,16 +139,11 @@
 <script src="js/quantity.js" type="module"></script>
 <script>
 
-  let mobileMenu=document.querySelector('.mobileMenu');
+  let mainmenu=document.querySelector('.mainmenu');
   document.addEventListener('click',(e)=>{
 if(e.target.classList.contains('menu')){
-
-  mobileMenu.classList.toggle('-translate-x-full');
-  mobileMenu.classList.toggle('translate-x-0');
-  e.target.classList.toggle("fa-solid");
-  e.target.classList.toggle("fa-x")
-  e.target.classList.toggle("fa-solid");
-    e.target.classList.toggle( "fa-bars")
+mainmenu.classList.toggle('hidden');
+mainmenu.classList.toggle('grid')
 
 }
   })
