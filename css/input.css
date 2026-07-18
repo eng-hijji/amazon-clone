@@ -13,3 +13,6 @@
   --color-card-taupe: #8c7a6b;
   --color-card-tan: #d2b48c;
 }
+html {
+  scroll-behavior: smooth;
+}

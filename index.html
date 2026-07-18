@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,10 +9,15 @@
 </head>
 <body class="font-sans font-medium min-h-screen">
   <header id="header" >
-    <div class="bg-accent-yellow  fixed w-full top-0 z-20">
+    <div class="bg-accent-yellow  fixed w-full top-0 z-30">
       <nav class="max-w-7xl mx-auto text-[#1D2311] flex items-center justify-between gap-4 px-4 py-3 ">
         <h1 class="text-2xl font-bold">HIJJI'S</h1>
-        <ul class="flex items-center gap-4 text-lg">
+        <div class="sm:hidden">
+          <i class="fa-solid fa-bars  text-2xl cursor-pointer  menu "></i>
+
+        </div>
+     
+        <ul class="sm:flex items-center gap-4 text-lg  hidden">
 
 
 
@@ -26,7 +31,7 @@
           <li><a href="#contact-us"   class="relative pb-1 text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">contact us</a></li>
         </ul>
 
-        <div class=" flex items-center gap-3">
+        <div class=" sm:flex items-center gap-3 hidden ">
           <div class="flex gap-0.5 items-center text-lg relative pb-1 text-gray-800 font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">log in
             <i class="fa fa-sign-in" aria-hidden="true"></i>
           </div>
@@ -35,9 +40,43 @@
           </div>
         </div>
 
-      </nav>
+      </nav>  </div>
 
-    </div>
+
+
+         <div class="fixed top-0 bottom-0 w-full  transition duration-300 ease bg-bg-dark text white z-10 text-white sm:hidden  py-20 px-6 text-xl font-light -translate-x-full mobileMenu">
+          <ul class="max-w-7xl mx-auto grid gap-6  text-center">
+            <li>Home</li>
+            <li>About us</li>
+            <li>Products</li>
+            <li>contact us</li>
+
+
+
+
+
+          </ul>
+          <div class="py-8 flex items-center justify-center gap-4">
+              <div class="relative flex items-center w-fit"><a href="checkout.html"><i class="fa-solid fa-cart-shopping  text-lg"></i>
+          <div class="absolute p-0.5 text-[14px] rounded-full w-5 h-5 flex items-center justify-center bg-red-500 text-white -top-3.5 -left-2 cartCounter">0</div></a>
+          </div>
+
+             <div class="flex gap-0.5 items-center text-lg relative pb-1 text-white font-semibold no-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:origin-bottom-right after:scale-x-0 after:bg-black after:transition-transform after:duration-300 after:ease-out hover:after:origin-bottom-left hover:after:scale-x-100">log in
+            <i class="fa fa-sign-in text-white" aria-hidden="true"></i>
+          </div>
+
+
+
+
+
+          </div>
+        </div>
+        <div></div>
+          </div>
+
+        </div>
+
+  
 
 
     <div class="bg-bg-dark py-20">
@@ -61,7 +100,7 @@
   </header>
   <main>
 
-    <section class="bg-[#FFD200] text-[#1A1D21] ">
+    <section class="bg-[#FFD200] text-[#1A1D21] " id="about">
          <h1 class="text-4xl text-center font-bold py-3">Who Are We</h1>
    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center justify-between gap-6 py-4 ">
        <div class=" grid gap-4">
@@ -79,7 +118,7 @@
    </div>
 
     </section>
-    <section class="bg-white text-[#111B1D]">
+    <section class="bg-white text-[#111B1D]" id="products">
       <div class="max-w-7xl mx-auto p-6 grid gap-4">
         <h1 class="font-bold text-3xl text-center">Our Products</h1>
 
@@ -96,6 +135,22 @@
   </main>
 <script src="js/script.js" type="module"></script>
 <script src="js/quantity.js" type="module"></script>
+<script>
+
+  let mobileMenu=document.querySelector('.mobileMenu');
+  document.addEventListener('click',(e)=>{
+if(e.target.classList.contains('menu')){
+
+  mobileMenu.classList.toggle('-translate-x-full');
+  mobileMenu.classList.toggle('translate-x-0');
+  e.target.classList.toggle("fa-solid");
+  e.target.classList.toggle("fa-x")
+  e.target.classList.toggle("fa-solid");
+    e.target.classList.toggle( "fa-bars")
+
+}
+  })
+</script>
   
 </body>
 </html>
