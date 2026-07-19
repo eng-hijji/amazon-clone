@@ -35,17 +35,17 @@ function handleCart(){
   let sum='';
   cart.forEach(element => { 
     let item=productsList[element.id];
-    sum+=`<div class="flex items-center gap-4 justify-between py-2">
-            <div class="img max-w-15 ">
+    sum+=`<div class="flex items-center gap-4 justify-between py-2 ">
+            <div class="img max-w-15 w-full min-w-5 ">
               <img src="${item.path}" alt="" class="aspects-square">
             </div>
-            <div class="flex flex-col gap-2">
+            <div class="flex flex-col items-center gap-2">
               <div class="name">${item.name}</div>
-              <div>${FullPrice(item.priceInCents)}</div>
+              <div>${FullPrice(item.priceInCents)}$</div>
             </div>
-            <div class="items-center  justify-center grid gap-2 quantity text-lg">
-              <div>quantity</div>
-              <div>${element.quantity}</div>
+            <div class="grid items-center  gap-2 quantity ">
+              <div >quantity</div>
+              <div class="text-center">${element.quantity}</div>
             </div>
             <div class="total">total: ${FullPrice(element.quantity*item.priceInCents)}$</div>
 
