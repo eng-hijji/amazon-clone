@@ -36,7 +36,6 @@
     --text-5xl--line-height: 1;
     --font-weight-light: 300;
     --font-weight-medium: 500;
-    --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --tracking-wide: 0.025em;
     --radius-lg: 0.5rem;
@@ -289,8 +288,8 @@
   .max-w-lg {
     max-width: var(--container-lg);
   }
-  .min-w-5 {
-    min-width: calc(var(--spacing) * 5);
+  .min-w-\[60px\] {
+    min-width: 60px;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -404,14 +403,8 @@
   .bg-\[\#FFD200\] {
     background-color: #FFD200;
   }
-  .bg-\[\#FFD200\]\/80 {
-    background-color: color-mix(in oklab, #FFD200 80%, transparent);
-  }
   .bg-\[\#FFD200\]\/90 {
     background-color: color-mix(in oklab, #FFD200 90%, transparent);
-  }
-  .bg-\[\#FFD200\]\/900 {
-    background-color: color-mix(in oklab, #FFD200 900%, transparent);
   }
   .bg-accent-yellow {
     background-color: var(--color-accent-yellow);
@@ -560,9 +553,6 @@
   }
   .text-\[\#FFD200\] {
     color: #FFD200;
-  }
-  .text-accent-yellow {
-    color: var(--color-accent-yellow);
   }
   .text-bg-dark {
     color: var(--color-bg-dark);
@@ -732,14 +722,29 @@
     .sm\:w-auto {
       width: auto;
     }
+    .sm\:w-full {
+      width: 100%;
+    }
     .sm\:max-w-7xl {
       max-width: var(--container-7xl);
     }
     .sm\:flex-row {
       flex-direction: row;
     }
+    .sm\:items-start {
+      align-items: flex-start;
+    }
+    .sm\:items-stretch {
+      align-items: stretch;
+    }
     .sm\:justify-between {
       justify-content: space-between;
+    }
+    .sm\:justify-normal {
+      justify-content: normal;
+    }
+    .sm\:justify-start {
+      justify-content: flex-start;
     }
     .sm\:gap-6 {
       gap: calc(var(--spacing) * 6);
