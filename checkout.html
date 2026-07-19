@@ -13,15 +13,15 @@
 </head>
 <body class="font-sans font-medium min-h-screen">
 
-    <div class="bg-accent-yellow  fixed w-full top-0 z-50 ">
-      <nav class="sm:max-w-7xl w-full mx-auto text-[#1D2311] flex items-center justify-between gap-4 px-4 py-3 ">
+      <div class="bg-accent-yellow  fixed w-full top-0 z-50">
+      <nav class="sm:max-w-7xl w-full sm:mx-auto text-[#1D2311] flex items-center justify-between gap-4 sm:px-4 sm:py-3 ">
     <div class="relative z-20 flex items-center justify-between gap-4 px-4 py-3 sm:py-0 sm:px-0  sm:w-auto bg-accent-yellow w-full ">    <h1 class="text-2xl font-bold ">HIJJI'S</h1>
         <div class="sm:hidden">
           <i class="fa-solid fa-bars  text-2xl cursor-pointer  menu "></i>
 
         </div></div>
      
-       <div class=" sm:flex flex-col sm:flex-row items-center justify-start pt-28 px-6   gap-10 sm:gap-6 sm:justify-between sm:px-0 sm:pt-0 fixed inset-0 sm:inset-auto sm:static   hidden text-white z-10 mainmenu bg-bg-dark/10 sm:bg-transparent ">
+       <div class=" sm:flex flex-col sm:flex-row items-center justify-start pt-28 px-6   gap-10 sm:gap-6 sm:justify-between sm:px-0 sm:pt-0 fixed inset-0 sm:inset-auto sm:static   hidden text-white z-10 mainmenu bg-bg-dark/60 sm:bg-transparent ">
  <ul class="flex items-center justify-center gap-6 text-lg flex-col sm:flex-row ">
 
 
@@ -72,5 +72,24 @@
 
 
 <script src="js/checkout.js" type="module"></script>
+<script>
+
+  let mainmenu=document.querySelector('.mainmenu');
+  let menu=document.querySelector('.menu');
+
+  document.addEventListener('click',(e)=>{
+if(e.target.classList.contains('menu')){
+mainmenu.classList.toggle('hidden');
+mainmenu.classList.toggle('grid');
+
+menu.classList.toggle('fa-bars');
+
+menu.classList.toggle('fa-xmark');
+
+ 
+
+}
+  })
+</script>
 </body>
 </html>
